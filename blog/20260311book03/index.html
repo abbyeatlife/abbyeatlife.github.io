@@ -295,6 +295,63 @@
         .back-to-top { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 12px auto 0; height: 36px; padding: 0 18px; background: var(--sage); color: var(--white); border: none; border-radius: 8px; cursor: pointer; font-family: 'Noto Sans TC', sans-serif; font-size: 0.82rem; font-weight: 500; transition: background 0.2s ease; white-space: nowrap; }
         .back-to-top:hover { background: var(--bark); }
         .back-to-top svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+   /* ── 工具引導區塊 ── */
+        .tool-cta-box {
+            max-width: 712px;
+            margin: 0 auto 48px;
+            padding: 28px 32px;
+            background: var(--warm);
+            border: 1.5px solid var(--sage-light);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+        .tool-cta-box .cta-eyebrow {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--terracotta);
+            letter-spacing: 0.06em;
+            margin-bottom: 6px;
+        }
+        .tool-cta-box h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--bark);
+            margin-bottom: 8px;
+        }
+        .tool-cta-box p {
+            font-size: 0.92rem;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        .tool-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--sage);
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 600;
+            padding: 12px 28px;
+            border-radius: 50px;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-sm);
+        }
+        .tool-cta-btn:hover {
+            background: var(--bark);
+            transform: translateY(-1px);
+        }
+        @media (max-width: 768px) {
+            .tool-cta-box {
+                margin: 0 24px 40px;
+                padding: 24px 20px;
+            }
+        }
+    
     </style>
 </head>
 <body>
@@ -506,6 +563,16 @@
 
     <p style="text-align: center; margin-top: 40px; font-size: 1.05rem; color: var(--bark); font-weight: 500;">算出來之後，你的 TDEE 跟你想像的相比，是多還是少呢？🌿</p>
 
+</div>
+
+<!-- 餐點計算工具引導 -->
+<div class="tool-cta-box">
+    <div class="cta-eyebrow">✦ 實用小工具</div>
+    <h4>算出每日熱量後，來看看這餐吃了多少？</h4>
+    <p>輸入食物名稱與大約克數，馬上估算一餐的熱量、三大營養素比例，還能查詢各類食物的微量營養素含量。</p>
+    <a href="https://abbyeatlife.github.io/courses/mealplan.html" target="_blank" rel="noopener noreferrer" class="tool-cta-btn">
+        🍚 前往「這餐吃了什麼？」計算機 →
+    </a>
 </div>
 
 <!-- 相關文章 + 回頂部 -->
