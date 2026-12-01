@@ -165,6 +165,100 @@
             border-color: var(--sage);
         }
 
+        /* ===== START HERE GUIDE ===== */
+        .start-here-wrap {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px 40px;
+            scroll-margin-top: 84px; /* 避開上方固定導覽列高度 */
+        }
+        .start-here-box {
+            background: var(--warm);
+            border: 1.5px solid var(--sage-light);
+            border-radius: var(--radius-lg);
+            padding: 28px 32px;
+            box-shadow: var(--shadow-sm);
+        }
+        .start-here-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 18px;
+        }
+        .start-here-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--bark);
+        }
+        .start-here-badge {
+            font-family: 'Noto Sans TC', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            background: var(--sage);
+            color: var(--white);
+            padding: 3px 10px;
+            border-radius: 50px;
+        }
+        .start-here-sub {
+            font-size: 0.88rem;
+            color: var(--text-light);
+        }
+        .roadmap-list {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+        }
+        .roadmap-item {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 16px 14px;
+            text-decoration: none;
+            color: inherit;
+            border: 1px solid rgba(139,158,126,0.2);
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .roadmap-item:hover {
+            transform: translateY(-3px);
+            border-color: var(--sage);
+            box-shadow: var(--shadow-md);
+        }
+        .roadmap-step {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--terracotta);
+            letter-spacing: 0.06em;
+            margin-bottom: 6px;
+        }
+        .roadmap-item h4 {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--bark);
+            line-height: 1.45;
+            margin-bottom: 8px;
+        }
+        .roadmap-item span.go-link {
+            font-size: 0.76rem;
+            color: var(--sage);
+            font-weight: 600;
+        }
+        @media (max-width: 960px) {
+            .roadmap-list { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .start-here-box { padding: 22px 18px; }
+            .roadmap-list { grid-template-columns: 1fr; }
+        }
+        
         /* ===== BLOG GRID ===== */
         .blog-section {
             max-width: 1100px;
@@ -343,6 +437,56 @@
     <button class="filter-tab" data-filter="女性專題">女性專題</button>
     <button class="filter-tab" data-filter="食譜筆記">食譜筆記</button>
     <button class="filter-tab" data-filter="Q&A">Q &amp; A</button>
+</div>
+
+    <!-- ===== START HERE GUIDE ===== -->
+<div class="start-here-wrap" id="start-here">
+    <div class="start-here-box">
+        <div class="start-here-header">
+            <div class="start-here-title">
+                <span class="start-here-badge">START HERE</span>
+                <span>第一次減肥？從這 5 篇入門地圖開始</span>
+            </div>
+            <div class="start-here-sub">照順序建立底層觀念，不用盲目節食也能穩定變瘦</div>
+        </div>
+        <div class="roadmap-list">
+            <a href="20260311book01/index.html" target="_self" class="roadmap-item">
+                <div>
+                    <div class="roadmap-step">STEP 01 · 破除迷思</div>
+                    <h4>為什麼你一直減不下來？</h4>
+                </div>
+                <span class="go-link">開始閱讀 →</span>
+            </a>
+            <a href="20260311book02/index.html" target="_self" class="roadmap-item">
+                <div>
+                    <div class="roadmap-step">STEP 02 · 抓對重點</div>
+                    <h4>低醣 vs 低脂，哪個才是真正的減肥關鍵？</h4>
+                </div>
+                <span class="go-link">繼續閱讀 →</span>
+            </a>
+            <a href="20260311book03/index.html" target="_self" class="roadmap-item">
+                <div>
+                    <div class="roadmap-step">STEP 03 · 算出基準</div>
+                    <h4>一天到底該吃多少熱量？TDEE 完整計算教學</h4>
+                </div>
+                <span class="go-link">繼續閱讀 →</span>
+            </a>
+            <a href="20260312book04/index.html" target="_self" class="roadmap-item">
+                <div>
+                    <div class="roadmap-step">STEP 04 · 營養分配</div>
+                    <h4>三大營養素怎麼吃？</h4>
+                </div>
+                <span class="go-link">繼續閱讀 →</span>
+            </a>
+            <a href="20260313book06/index.html" target="_self" class="roadmap-item">
+                <div>
+                    <div class="roadmap-step">STEP 05 · 生活實戰</div>
+                    <h4>外食族減脂實戰：超商、便當店、餐廳都能吃</h4>
+                </div>
+                <span class="go-link">完成入門 →</span>
+            </a>
+        </div>
+    </div>
 </div>
 
 <!-- ===== BLOG GRID ===== -->
