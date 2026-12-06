@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>巴菲特的長壽，不只是漢堡與可樂 — Abby營養師</title>
+<meta name="description" content="看到巴菲特愛吃漢堡、喝可樂卻活到 96 歲，就覺得不用控制飲食？從倖存者偏差、睡眠、定期檢查到掌控感，聊聊長壽背後被忽略的全貌。">
+<meta property="og:title" content="巴菲特的長壽，不只是漢堡與可樂">
+<meta property="og:description" content="長壽不單單是飲食問題，健康是全面性的照顧。">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#D9779B;--sage-light:#F4C6D6;--sage-pale:#FDF0F4;--cream:#FFFBFC;--warm:#F9ECEF;--bark:#4A2F3A;--bark-light:#7A5A66;--terracotta:#B84A72;--white:#FFFFFF;--text:#2E2227;--text-light:#86707A;--shadow-sm:0 1px 3px rgba(74,47,58,0.06);--shadow-md:0 4px 20px rgba(74,47,58,0.08);--radius:12px;--radius-lg:20px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Noto Sans TC',sans-serif;color:var(--text);background:var(--cream);line-height:1.8;-webkit-font-smoothing:antialiased}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,251,252,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(217,119,155,0.12);transition:box-shadow .3s ease}
+nav.scrolled{box-shadow:var(--shadow-md)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;color:var(--bark);text-decoration:none}
+.nav-logo span{color:var(--sage)}
+.nav-links{display:flex;gap:8px;align-items:center}
+.nav-links a{text-decoration:none;color:var(--text-light);font-size:.9rem;font-weight:500;padding:6px 14px;border-radius:8px;transition:all .2s ease}
+.nav-links a:hover{color:var(--bark);background:var(--sage-pale)}
+.nav-links a.cta{background:var(--sage);color:var(--white)}
+.nav-links a.cta:hover{background:var(--bark)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.menu-toggle span{display:block;width:22px;height:2px;background:var(--bark);margin:5px 0;border-radius:2px}
+.article-header{padding:100px 24px 40px;max-width:760px;margin:0 auto}
+.back-link{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--sage);font-size:.88rem;font-weight:500;margin-bottom:28px;transition:color .2s ease}
+.back-link:hover{color:var(--bark)}
+.series-badge{display:inline-flex;align-items:center;gap:8px;background:var(--sage-pale);border-radius:50px;padding:5px 14px;margin-bottom:16px}
+.series-badge .tag{font-size:.75rem;font-weight:600;color:var(--terracotta);letter-spacing:.05em}
+.article-header h1{font-family:'Playfair Display','Noto Sans TC',serif;font-size:2.3rem;font-weight:600;color:var(--bark);line-height:1.35;letter-spacing:-.02em;margin-bottom:16px}
+.article-meta{font-size:.88rem;color:var(--text-light);display:flex;align-items:center;gap:16px}
+.article-meta .author{font-weight:500;color:var(--bark)}
+.article-cover{max-width:760px;margin:0 auto 40px;padding:0 24px}
+.css-cover{width:100%;height:240px;border-radius:var(--radius-lg);box-shadow:var(--shadow-md);display:flex;flex-direction:column;justify-content:flex-end;padding:32px;position:relative;overflow:hidden;background:linear-gradient(135deg,#E58AA9 0%,#D9779B 50%,#B84A72 100%)}
+.css-cover::before{content:'';position:absolute;top:-30px;right:-30px;width:160px;height:160px;border:2px solid rgba(255,255,255,.2);border-radius:50%}
+.css-cover::after{content:'';position:absolute;top:10px;right:10px;width:80px;height:80px;border:1px solid rgba(255,255,255,.12);border-radius:50%}
+.css-cover .cover-cat{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.65);margin-bottom:8px}
+.css-cover .cover-title{font-family:'Playfair Display','Noto Sans TC',serif;font-size:1.35rem;line-height:1.4;font-weight:600;color:var(--white)}
+.article-content{max-width:760px;margin:0 auto;padding:0 24px 60px}
+.article-content p{font-size:1.05rem;line-height:2;color:var(--text);margin-bottom:20px}
+.article-content h2{font-family:'Playfair Display','Noto Sans TC',serif;font-size:1.6rem;font-weight:600;color:var(--bark);margin:48px 0 20px}
+.article-content strong{color:var(--bark);font-weight:600}
+.article-content a{color:var(--terracotta);text-underline-offset:3px}
+.highlight-box{background:var(--sage-pale);border-left:4px solid var(--sage);border-radius:0 var(--radius) var(--radius) 0;padding:20px 24px;margin:24px 0}
+.highlight-box .box-label,.note-box .box-label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sage);margin-bottom:10px}
+.highlight-box p{margin-bottom:10px;font-size:1rem;color:var(--bark)}
+.highlight-box p:last-child,.note-box p:last-child{margin-bottom:0}
+.note-box{background:rgba(184,74,114,.07);border-left:4px solid var(--terracotta);border-radius:0 var(--radius) var(--radius) 0;padding:20px 24px;margin:24px 0}
+.note-box .box-label{color:var(--terracotta)}
+.note-box p{margin-bottom:8px;font-size:.95rem;color:var(--bark)}
+.pull-quote{border-left:4px solid var(--terracotta);background:rgba(184,74,114,.06);border-radius:0 var(--radius) var(--radius) 0;padding:20px 24px;margin:28px 0}
+.pull-quote p{font-family:'Playfair Display','Noto Sans TC',serif;font-size:1.1rem;font-style:italic;color:var(--bark);line-height:1.75;margin:0!important}
+.key-point{background:var(--bark);color:var(--white);border-radius:var(--radius);padding:22px 26px;margin:28px 0}
+.key-point p{color:rgba(255,255,255,.92);font-size:1rem;margin-bottom:0;line-height:1.9}
+.key-point strong{color:var(--sage-light)}
+.section-divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:40px 0}
+.section-divider::before,.section-divider::after{content:'';flex:1;height:1px;background:var(--sage-light)}
+.section-divider .dot{width:5px;height:5px;background:var(--sage-light);border-radius:50%}
+.article-tags{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--sage-light);display:flex;flex-wrap:wrap;gap:.5rem}
+.article-tags .tag{background:var(--sage-pale);color:var(--sage);font-size:12px;padding:.3rem .9rem;border-radius:999px;letter-spacing:.05em}
+.related-articles{max-width:760px;margin:0 auto;padding:0 24px 48px}
+.related-articles h4{font-family:'Playfair Display','Noto Sans TC',serif;font-size:1.1rem;font-weight:600;color:var(--bark);margin-bottom:16px;text-align:center}
+.related-grid{display:flex;flex-direction:column;gap:8px}
+.related-card{background:var(--white);border-radius:var(--radius);padding:13px 20px;text-decoration:none;border:1px solid rgba(217,119,155,.15);transition:all .2s ease;text-align:center}
+.related-card:hover{background:var(--sage-pale);border-color:var(--sage-light)}
+.related-card .rc-h{font-size:.9rem;font-weight:500;color:var(--bark-light);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.related-card:hover .rc-h{color:var(--bark)}
+.back-to-top{display:flex;align-items:center;justify-content:center;gap:6px;margin:12px auto 0;height:36px;padding:0 18px;background:var(--sage);color:var(--white);border:none;border-radius:8px;cursor:pointer;font-family:'Noto Sans TC',sans-serif;font-size:.82rem;font-weight:500;transition:background .2s ease;white-space:nowrap}
+.back-to-top:hover{background:var(--bark)}
+.back-to-top svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.article-footer{max-width:760px;margin:0 auto;padding:0 24px 80px}
+.article-footer-divider{border:none;border-top:1px solid var(--sage-light);margin-bottom:36px}
+.author-card{display:flex;align-items:center;gap:20px;background:var(--white);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-sm)}
+.author-avatar{width:64px;height:64px;border-radius:50%;background:var(--sage-pale);flex-shrink:0;overflow:hidden}
+.author-avatar img{width:100%;height:100%;object-fit:cover}
+.author-info h4{font-size:1rem;font-weight:500;color:var(--bark);margin-bottom:4px}
+.author-info p{font-size:.85rem;color:var(--text-light);line-height:1.6}
+.author-links{display:flex;gap:8px;margin-top:10px}
+.author-links a{font-size:.8rem;padding:4px 12px;border-radius:50px;text-decoration:none;background:var(--sage-pale);color:var(--sage);font-weight:500;transition:all .2s ease}
+.author-links a:hover{background:var(--sage);color:var(--white)}
+footer{background:var(--bark);color:rgba(255,255,255,.6);text-align:center;padding:32px 24px;font-size:.82rem}
+@media(max-width:768px){.nav-links{display:none}.nav-links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--cream);padding:16px 24px;box-shadow:var(--shadow-md)}.menu-toggle{display:block}.article-header h1{font-size:1.7rem}.author-card{flex-direction:column;text-align:center}.author-links{justify-content:center}}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:12px 0 28px}
+.case-card{background:var(--white);border-top:4px solid var(--sage);border-radius:var(--radius);box-shadow:var(--shadow-md);padding:22px 18px 20px;text-align:center}
+.case-card.warn{border-top-color:var(--terracotta)}
+.case-card .ic{font-size:2rem;line-height:1;margin-bottom:10px}
+.case-card .t{font-weight:600;color:var(--bark);font-size:1rem;margin-bottom:6px}
+.case-card .d{font-size:.88rem;line-height:1.7;color:var(--text-light)}
+.takeaways{background:var(--white);border:1px solid rgba(217,119,155,.3);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:28px 28px 20px;margin:20px 0 8px}
+.takeaways .kt{font-size:.75rem;font-weight:700;letter-spacing:.12em;color:var(--sage);margin-bottom:4px}
+.takeaways .ks{font-size:.88rem;color:var(--text-light);margin-bottom:16px}
+.takeaways ul{list-style:none}
+.takeaways li{position:relative;padding-left:30px;margin-bottom:14px;font-size:.98rem;line-height:1.85;color:var(--text)}
+.takeaways li::before{content:'✓';position:absolute;left:0;top:0;color:var(--terracotta);font-weight:700}
+@media(max-width:560px){.case-grid{grid-template-columns:1fr}.takeaways{padding:22px 20px 14px}}
+</style>
+<base target="_blank">
+</head>
+<body>
+
+<nav id="navbar">
+<div class="nav-inner">
+<a href="../../index.html" class="nav-logo">Abby<span>.</span></a>
+<button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="選單"><span></span><span></span><span></span></button>
+<div class="nav-links">
+<a href="/index.html#podcast">Podcast</a>
+<a href="/index.html#about">關於我</a>
+<a href="/blog/index.html">Blog</a>
+<a href="/qa/index.html">Q&amp;A</a>
+<a href="/note/index.html">Note</a>
+<a href="/index.html#contact" class="cta">聯絡我</a>
+</div>
+</div>
+</nav>
+
+<div class="article-header">
+<a href="../index.html" class="back-link">← 回到所有文章</a>
+<div class="series-badge"><span class="tag">生活分享</span></div>
+<h1>巴菲特的長壽，不只是漢堡與可樂</h1>
+<div class="article-meta"><span class="author">Abby營養師</span><span>2026 年 12 月 6 日</span></div>
+</div>
+
+<div class="article-cover">
+<div class="css-cover">
+<div class="cover-cat">生活分享</div>
+<div class="cover-title">巴菲特的長壽，不只是漢堡與可樂</div>
+</div>
+</div>
+
+<div class="article-content">
+
+<p>巴菲特在 <strong>2026 年 12 月 1 日（美國時間）</strong>畫下了生命的句點。</p>
+
+<p>雖然我沒有刻意追逐過他，但在建立個人理財觀的過程中，所涉獵的許多書籍與作者都會提到他的概念，像是<strong>投資應該著眼於長期</strong>、不要輕易單押一家公司、可以考慮透過<strong>指數型 ETF 分散風險</strong>，並且要有<strong>穩定的收入</strong>作為基礎。即便我不是熱衷研究理財的人，不看財務報表，也沒有興趣花大量時間天天盯盤，但過去的投資經驗裡，光是掌握這幾點，我就覺得受用無窮，也認為這些概念適用於人生許多面向。</p>
+
+<p>因此，我對巴菲特一直抱持著正面的印象，收到他離世的消息時，心裡頓時有些難過。</p>
+
+<div class="section-divider"><span class="dot"></span></div>
+
+<h2>網路上流傳的「漢堡可樂長壽論」</h2>
+
+<p>這幾天網路上開始流傳許多他的經典影音，平常比較關注健康領域的我，也滑到了他對飲食與健康的見解。</p>
+
+<p>其中一則短影音，是巴菲特分享自己的飲食習慣。他提到，自己從六歲開始就很喜歡薯條、漢堡和聖代，還開玩笑說<strong>六歲左右是死亡率最低的年齡之一</strong>，所以他決定像六歲小孩一樣吃東西。他也表示，與其吃那些在他心中喜好排名第 40 名的花椰菜、蘆筍，不如選擇最愛吃的食物。當然，他也有補充這<strong>可能只適用於他個人</strong>，並不是要大家照做。</p>
+
+<p>影片底下有很多人留言，希望自己也能這樣吃、跟他一樣長壽；也有人猜測他可能不是每天都這麼吃，而我們確實無從得知他的飲食全貌。對此我有兩點想法：</p>
+
+<div class="case-grid">
+<div class="case-card"><div class="ic">😋</div><div class="t">他懂得享受食物</div><div class="d">不帶著罪惡感進食，與食物的關係是輕鬆的</div></div>
+<div class="case-card"><div class="ic">🔥</div><div class="t">他的重心在熱愛的事物</div><div class="d">能成為如此有影響力的人，生活重心顯然不是糾結於飲食</div></div>
+</div>
+
+<p>所以我認為，巴菲特長壽背後值得探討的，<strong>可能不只是他吃了什麼，而是他對生命始終保有某種熱情。</strong></p>
+
+<div class="section-divider"><span class="dot"></span></div>
+
+<h2>我們太容易「對號入座」</h2>
+
+<p>人往往很容易對號入座，看到一個長壽的人吃某種食物，就認為那是他長壽的原因。這其實是很常見的<strong>「倖存者偏差」</strong>。</p>
+
+<div class="case-grid">
+<div class="case-card"><div class="ic">🍔</div><div class="t">我們看得到的</div><div class="d">一位活到 96 歲、飲食相對隨性的人，被剪成影片到處流傳</div></div>
+<div class="case-card warn"><div class="ic">👻</div><div class="t">我們看不到的</div><div class="d">飲食習慣相似、卻沒有活到這個年紀的人，沒有人為他們剪影片</div></div>
+</div>
+
+<p>大眾常只看到他不忌口、甚至據說每天喝可樂卻能活到 96 歲，便想著要仿效他的吃法。然而，<strong>每個人的身體條件與健康風險都不同，不能單憑一個人的經驗，就推論某種飲食方式適合所有人。</strong></p>
+
+<div class="section-divider"><span class="dot"></span></div>
+
+<h2>長壽背後，那些被忽略的拼圖</h2>
+
+<p>我看了一些關於巴菲特的健康整理，發現他並不是完全不在意健康。大眾在接收碎片化資訊時，比較容易忽略以下這幾塊：</p>
+
+<div class="case-grid">
+<div class="case-card"><div class="ic">🧬</div><div class="t">基因、環境與醫療資源</div><div class="d">長壽本來就有一部分與先天遺傳有關，這是無法複製的條件</div></div>
+<div class="case-card"><div class="ic">🩺</div><div class="t">定期檢查，聽從專業</div><div class="d">據報導，他曾被醫師要求在改善飲食與開始運動之間擇一，最後選擇每週規律運動 3 天，並請專業教練指導</div></div>
+<div class="case-card"><div class="ic">😴</div><div class="t">守住睡眠</div><div class="d">據訪談，他通常每晚睡足八小時，懂得取捨、減少不必要的干擾</div></div>
+<div class="case-card"><div class="ic">♠️</div><div class="t">保持大腦敏銳</div><div class="d">長期閱讀、熱衷玩橋牌，持續運用邏輯思考與好奇心</div></div>
+</div>
+
+<p>換句話說，他不僅在投資理財上有<strong>長期穩定的紀律</strong>，健康方面也並非完全放任自己，而是<strong>願意在有需要時，聽從專業建議，調整自己的生活方式。</strong></p>
+
+<p>身為掌管龐大事業的人，肯定需要花大量時間吸收資訊與溝通管理，但他依然有辦法守住自己的睡眠，關鍵就在於懂得<strong>「取捨」</strong>。身體保養好了，頭腦也比較能維持清晰，進而做出更好的決策，這對人生來說就是一個<strong>正向循環</strong>。</p>
+
+<div class="key-point">
+<p>我覺得其中一個很關鍵的共通點，是他守護了生活各個層面的<strong>「掌控感」</strong>：知道哪些事情對自己重要，懂得把時間留給真正有價值的事，不需要一味迎合外界的期待。因為自主性高，不容易被外界干擾擺布，自然不會承受過多無謂的消耗，這也呼應了現代人不少健康問題，都和日積月累的<strong>「慢性壓力」</strong>有關。</p>
+</div>
+
+<p>總而言之，巴菲特的長壽，以及他晚年依然維持良好的生活品質，<strong>絕不只是單純的飲食問題，而是全面性的身心照顧。</strong></p>
+
+<div class="section-divider"><span class="dot"></span></div>
+
+<h2>「那是因為他命好」？</h2>
+
+<p>寫到這裡，我突然想到另一種很常見的聲音。每當分享這類內容時，總會有人帶著一點無奈或酸酸的口氣說：<strong>「那是因為他命好、基因好、有錢有資源，一般老百姓哪能比？」</strong></p>
+
+<div class="note-box">
+<div class="box-label">💭 換個角度想</div>
+<p>我能理解這種感受，但我覺得，經常把別人的健康或成功全部歸功於「命好」，<strong>對自己的人生其實沒有任何幫助。</strong>這句話看似合理，卻往往成了我們給自己設下的限制，等於親手關上了改變的大門。</p>
+<p>你今天會點開這篇文章，就代表心裡也許還有一絲希望，期待自己能過得更健康、更順利。既然如此，不如先放下「他只是好命」的想法，看看<strong>在我們現有的條件下，有哪些觀念是可以套用在自己身上的？</strong>哪怕只做一點點微調，人生都會往更好的方向移動。</p>
+</div>
+
+<div class="section-divider"><span class="dot"></span></div>
+
+<h2>你這輩子只有一副身體</h2>
+
+<p>巴菲特在演講中曾說過一段很經典的話（以下為轉述）：</p>
+
+<div class="pull-quote">
+<p>想像你現在可以挑世界上任何一輛喜歡的車，明天早上它就會停在你家門口。但條件是，這將是你這輩子唯一能擁有的一輛車，永遠不能換。你會怎麼對待這輛車？你一定會把車主手冊讀個五遍、把它停在車庫裡，一發現小刮痕或鏽斑就立刻處理，絕不讓它風吹日曬雨淋。</p>
+</div>
+
+<p>接著他說，我們這輩子也只有<strong>這一副大腦和身體</strong>。你在年輕時怎麼對待它，就會影響它在四、五十歲，甚至六、七十歲時，還能不能維持良好的運作。如果現在不懂得保養，等到老了、生鏽了才想修復，可能就太遲了。</p>
+
+<p>這段話真的很值得反覆提醒自己，該如何看待健康、看待這個<strong>我們這輩子僅有的身軀</strong>。</p>
+
+<p>人有時候很容易把目光放在「別人有、而自己沒有」的東西上，羨慕別人的身材、財富、健康與生活狀態。但仔細想想，<strong>與其一直追逐別人擁有的，不如先好好把握自己已經擁有的，再從這個起點出發</strong>，才是讓人生真正感到踏實與圓滿的做法。</p>
+
+<h2>重點摘錄</h2>
+
+<div class="takeaways">
+<div class="kt">KEY TAKEAWAYS</div>
+<div class="ks">給看到「漢堡可樂也能長壽」，開始懷疑要不要控制飲食的你</div>
+<ul>
+<li><strong>小心倖存者偏差：</strong>我們只看得到長壽的特例，看不到飲食相似卻沒活到那個年紀的人。</li>
+<li><strong>長壽是全面性的照顧：</strong>基因、定期檢查、聽從專業、睡眠、保持大腦活躍，都是被碎片化資訊忽略的拼圖。</li>
+<li><strong>守住掌控感，減少慢性壓力：</strong>知道什麼對自己重要，把時間留給真正有價值的事。</li>
+<li><strong>不要用「命好」關上改變的門：</strong>把握自己已經擁有的，從現有條件出發，一點點微調就會有改變。</li>
+</ul>
+</div>
+
+<div class="note-box" style="margin-top:36px">
+<div class="box-label">📌 閱讀前後的小提醒</div>
+<p><strong>資訊來源說明：</strong>本文內容整理自網路上公開的影片、訪談與報導，以及我個人的閱讀與觀察，部分細節（如巴菲特的飲食、運動安排與演講內容）未能逐一對照原始出處，<strong>可能與事實有出入，僅供參考。</strong>文中提到的投資觀念屬個人經驗分享，不構成投資建議。</p>
+<p><strong>健康聲明：</strong>本文的飲食與生活建議，主要針對<strong>一般健康大眾</strong>。若你本身有疾病、不適症狀，或正在服藥、接受治療，請<strong>先諮詢醫師或其他正規醫療管道</strong>，再決定是否調整飲食與運動。</p>
+</div>
+
+<div class="article-tags">
+<span class="tag">生活分享</span>
+<span class="tag">巴菲特</span>
+<span class="tag">倖存者偏差</span>
+<span class="tag">長壽</span>
+<span class="tag">睡眠</span>
+<span class="tag">健康管理</span>
+</div>
+
+</div>
+
+<div class="related-articles">
+<h4>繼續閱讀</h4>
+<div class="related-grid">
+<a href="../20260319life01/index.html" class="related-card"><div class="rc-h">那是因為你命好</div></a>
+<a href="../20260303-thesims/index.html" class="related-card"><div class="rc-h">好用的身體更重要</div></a>
+<a href="../20260901qa08/index.html" class="related-card"><div class="rc-h">減肥期間，可以吃麥當勞嗎？</div></a>
+</div>
+<button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+<svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg>回頂部
+</button>
+</div>
+
+<div class="article-footer">
+<hr class="article-footer-divider">
+<div class="author-card">
+<div class="author-avatar"><img src="../../images/abby01.png" alt="Abby"></div>
+<div class="author-info">
+<h4>Abby 營養師</h4>
+<p>營養師、健身教練、Podcaster。分享日常觀察、體驗與感悟，給有緣的人。</p>
+<div class="author-links">
+<a href="https://open.firstory.me/user/ckozpivfd62q20873ef19znib/platforms" target="_blank">🎙️ Podcast</a>
+<a href="https://www.instagram.com/abby.eat.life/" target="_blank">📷 Instagram</a>
+</div>
+</div>
+</div>
+</div>
+
+<footer><p>© 2026 Abby Eat Life — Abby營養師 ✦ 用心生活，好好吃飯</p></footer>
+
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>20)});
+</script>
+</body>
+</html>
