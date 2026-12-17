@@ -106,6 +106,12 @@
   </url>
 
   <!-- ── BLOG ── -->
+     <url>
+    <loc>https://abbyeatlife.github.io/blog/20261217/index.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
    <url>
     <loc>https://abbyeatlife.github.io/blog/20261206/index.html</loc>
     <lastmod>2026-12-06</lastmod>
