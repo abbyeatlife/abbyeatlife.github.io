@@ -53,7 +53,7 @@
         .article-content{max-width:760px;margin:0 auto;padding:0 24px 60px}
         .article-content p{font-size:1.05rem;line-height:2;color:var(--text);margin-bottom:20px}
         .article-content h2{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:600;color:var(--bark);margin:48px 0 20px}
-        .article-content strong{color:var(--bark);font-weight:600}
+        .article-content strong{color:var(--bark);font-weight:700}
         .article-content em{color:var(--sage);font-style:normal;font-weight:500}
 
         .pull-quote{border-left:4px solid var(--sage);background:var(--sage-pale);border-radius:0 var(--radius) var(--radius) 0;padding:20px 24px;margin:28px 0}
@@ -62,6 +62,21 @@
         .key-point{background:var(--bark);color:var(--white);border-radius:var(--radius);padding:22px 26px;margin:32px 0}
         .key-point p{color:rgba(255,255,255,0.92);font-size:1rem;margin-bottom:0;line-height:1.9}
         .key-point strong{color:var(--sage-light)}
+
+        /* Emoji Flow Box */
+        .flow-block{margin:32px 0}
+        .flow-label{text-align:center;font-size:0.86rem;font-weight:700;letter-spacing:0.03em;margin-bottom:14px;color:var(--sage)}
+        .flow-block.warn .flow-label{color:#B86B43}
+        .flow-row{display:flex;align-items:stretch;justify-content:center;gap:10px}
+        .flow-step{flex:1;min-width:0;background:var(--sage-pale);border:1.5px solid rgba(139,158,126,0.35);border-radius:var(--radius);padding:16px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:var(--shadow-sm)}
+        .flow-block.warn .flow-step{background:#FFFDF9;border-color:rgba(193,127,89,0.4)}
+        .flow-emoji{font-size:1.65rem;line-height:1}
+        .flow-text{font-size:0.88rem;line-height:1.5;color:var(--bark);font-weight:500}
+        .flow-text small{display:block;font-size:0.78rem;color:var(--text-light);font-weight:400;margin-top:2px}
+        .flow-arrow{display:flex;align-items:center;justify-content:center;color:var(--sage);font-weight:700;font-size:1.1rem;flex-shrink:0}
+        .flow-block.warn .flow-arrow{color:var(--terracotta)}
+        .flow-note{margin-top:12px;padding:10px 16px;border-radius:var(--radius);background:var(--sage-pale);color:var(--bark);font-size:0.88rem;font-weight:500;text-align:center;line-height:1.6}
+        .flow-block.warn .flow-note{background:var(--warm);color:#A15835}
 
         .info-list{background:var(--white);border-radius:var(--radius);padding:24px 28px;margin:24px 0;border:1px solid rgba(139,158,126,0.2)}
         .info-list p{font-size:1rem;font-weight:600;color:var(--bark);margin-bottom:12px}
@@ -132,6 +147,8 @@
             .article-header h1{font-size:1.7rem}
             .author-card{flex-direction:column;text-align:center}
             .author-links{justify-content:center}
+            .flow-row{flex-direction:column;gap:8px}
+            .flow-arrow{transform:rotate(90deg);font-size:1rem}
         }
     </style>
 </head>
@@ -173,9 +190,9 @@
 
 <div class="article-content">
 
-    <p>我有一個觀察，在我接觸過的學員裡面，很多人並不是「不夠努力」，而是「用力的方向搞錯了」。</p>
+    <p>我有一個觀察，在我接觸過的學員裡面，很多人並不是「不夠努力」，而是<strong>「用力的方向搞錯了」</strong>。</p>
 
-    <p>她們看了很多文章、追了很多帳號、買了很多課，卻還是在原地打轉。不是因為懶，而是因為她察覺不到自己現在卡在哪裡。</p>
+    <p>她們看了很多文章、追了很多帳號、買了很多課，卻還是在原地打轉。不是因為懶，而是因為<strong>她察覺不到自己現在卡在哪裡</strong>。</p>
 
     <p>這讓我想到一件事：在開始行動之前，你需要先看一張地圖。</p>
 
@@ -187,28 +204,81 @@
 
     <p>聽起來很豐富對不對？</p>
 
-    <p>但問題是，這三種資訊之間的落差，大到你可能沒有意識到。</p>
+    <p>但問題是，<strong>這三種資訊之間的落差，大到你可能沒有意識到</strong>。</p>
 
     <div class="pull-quote">
-        <p>研究是在嚴格控制的條件下得出來的結論，有它的前提、有它的適用族群。研究說「運動後30分鐘內攝取20–40克蛋白質有助於肌肉合成」，這是真的——但你選擇吃乳清蛋白、全熟雞蛋、還是豆腐，吸收速度和實際效果就不一樣了。而且這個研究對象可能是年輕男性，不是你。</p>
+        <p>研究是在嚴格控制的條件下得出來的結論，有它的前提、有它的適用族群。研究說「運動後30分鐘內攝取20–40克蛋白質有助於肌肉合成」，這是真的——但你選擇吃乳清蛋白、全熟雞蛋、還是豆腐，<strong>吸收速度和實際效果就不一樣了</strong>。而且這個研究對象可能是年輕男性，不是你。</p>
     </div>
 
     <p>做法從學理延伸出來，但中間已經有了第一個落差。然後，即便你掌握了正確的做法，你還要面對你的現實生活。再往下，就算環境條件都克服了，你還需要一套因應各種突發情境的對策。</p>
 
-    <p>這些落差，才是大多數人真正卡住的地方。</p>
+    <p><strong>這些落差，才是大多數人真正卡住的地方。</strong></p>
+
+    <!-- Flow 1: 為什麼容易原地打轉 -->
+    <div class="flow-block warn">
+        <div class="flow-label">⚠️ 為什麼明明很努力，卻還在原地打轉？</div>
+        <div class="flow-row">
+            <div class="flow-step">
+                <div class="flow-emoji">📚</div>
+                <div class="flow-text">看到單一研究結論</div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+                <div class="flow-emoji">🏃</div>
+                <div class="flow-text">直接照抄做法</div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+                <div class="flow-emoji">🧱</div>
+                <div class="flow-text">撞上現實生活<small>（環境、突發狀況）</small></div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+                <div class="flow-emoji">😵</div>
+                <div class="flow-text">做不到就放棄<small>又再換下個方法</small></div>
+            </div>
+        </div>
+        <div class="flow-note">🔁 不是你不夠努力，而是少了「看清中間落差」這一步</div>
+    </div>
 
     <div class="section-divider"><span class="dot"></span></div>
 
     <h2>我想帶你看的那張地圖</h2>
 
-    <p>我把體態管理的認知分成四個層次，每一層都和下一層之間存在落差——而你目前卡的位置，決定了我們應該從哪裡開始。</p>
+    <p>我把體態管理的認知分成四個層次，每一層都和下一層之間存在落差——而<strong>你目前卡的位置，決定了我們應該從哪裡開始</strong>。</p>
+
+    <!-- Flow 2: 四層地圖總覽 -->
+    <div class="flow-block">
+        <div class="flow-label">✨ 體態管理的四層認知地圖</div>
+        <div class="flow-row">
+            <div class="flow-step">
+                <div class="flow-emoji">🔬</div>
+                <div class="flow-text">01 學理層<small>懂「為什麼」</small></div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+                <div class="flow-emoji">🛠️</div>
+                <div class="flow-text">02 做法層<small>學會工具</small></div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+                <div class="flow-emoji">🏠</div>
+                <div class="flow-text">03 環境層<small>看清現實</small></div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+                <div class="flow-emoji">🎯</div>
+                <div class="flow-text">04 情境對策<small>真正能執行</small></div>
+            </div>
+        </div>
+    </div>
 
     <!-- Layer 1 -->
     <div class="layer-card">
         <div class="layer-number">Layer 01 — 學理層</div>
         <div class="layer-title">理解背後的生理機制</div>
         <div class="layer-body">
-            比如胰島素阻抗為什麼會讓身體傾向囤積脂肪？Leptin（瘦素）是怎麼影響飢餓感的？睡眠不足為什麼會讓皮質醇升高、讓你隔天更難控制食慾？這一層不是要你變成研究員，而是讓你理解「為什麼這樣做有效」，這樣你比較不容易被說法帶著走。
+            比如胰島素阻抗為什麼會讓身體傾向囤積脂肪？Leptin（瘦素）是怎麼影響飢餓感的？睡眠不足為什麼會讓皮質醇升高、讓你隔天更難控制食慾？這一層不是要你變成研究員，而是<strong>讓你理解「為什麼這樣做有效」</strong>，這樣你比較不容易被說法帶著走。
         </div>
         <div class="layer-caveat">⚠ 研究 ≠ 處方。條件越嚴格，離真實生活越遠。這一層懂得越多，越需要往下問：「那我具體要怎麼做？」</div>
     </div>
@@ -220,7 +290,7 @@
         <div class="layer-number">Layer 02 — 做法層</div>
         <div class="layer-title">具體的工具與方法</div>
         <div class="layer-body">
-            計算TDEE（每日總消耗熱量）、食物分類與份量估計、每餐蛋白質目標的設定（一般建議每公斤體重攝取1.6–2.2克蛋白質）、怎麼看食品標示。這些是可以學習的技能，但需要練習才會內化。很多人停在「聽過」的階段，卻從來沒有實際操作過。
+            計算TDEE（每日總消耗熱量）、食物分類與份量估計、每餐蛋白質目標的設定（一般建議每公斤體重攝取1.6–2.2克蛋白質）、怎麼看食品標示。這些是可以學習的技能，但<strong>需要練習才會內化</strong>。很多人停在「聽過」的階段，卻從來沒有實際操作過。
         </div>
         <div class="layer-caveat">⚠ 同樣的學理，工具不同，結果就不同。選乳清、烤雞還是豆腐，吸收率和飽足感都不一樣。</div>
     </div>
@@ -232,7 +302,7 @@
         <div class="layer-number">Layer 03 — 環境層</div>
         <div class="layer-title">你的生活現實</div>
         <div class="layer-body">
-            你住在哪裡、怎麼取得食物、和誰一起吃飯、工作節奏是什麼樣子。這一層最常被忽略，但它其實是執行力的天花板。工作時間不規律、家人的飲食習慣、長期外食的環境——知道怎麼做是一回事，在你的生活裡能不能做又是另一回事。
+            你住在哪裡、怎麼取得食物、和誰一起吃飯、工作節奏是什麼樣子。這一層最常被忽略，但它其實是<strong>執行力的天花板</strong>。工作時間不規律、家人的飲食習慣、長期外食的環境——知道怎麼做是一回事，在你的生活裡能不能做又是另一回事。
         </div>
         <div class="layer-caveat">⚠ 環境不改變，行為很難持續。這一層不處理，上面兩層都是空的。</div>
     </div>
@@ -244,7 +314,7 @@
         <div class="layer-number">Layer 04 — 情境對策層</div>
         <div class="layer-title">在限制中找到真正能執行的方法</div>
         <div class="layer-body">
-            加班、出差、聚餐、情緒低潮——這些情境你怎麼應對？吃飯吃太快、夜晚特別想吃東西、外食根本沒辦法控制……這一層的對策沒有標準答案，因為它必須是你的答案：吃飯放慢速度、外食優先選蛋白質、夜晚想吃東西時的替代方案、聚餐當天的前後調整策略。
+            加班、出差、聚餐、情緒低潮——這些情境你怎麼應對？吃飯吃太快、夜晚特別想吃東西、外食根本沒辦法控制……<strong>這一層的對策沒有標準答案，因為它必須是你的答案</strong>：吃飯放慢速度、外食優先選蛋白質、夜晚想吃東西時的替代方案、聚餐當天的前後調整策略。
         </div>
         <div class="layer-caveat">⚠ 對策必須符合你的作息、口味、壓力模式。別人的情境對策，不一定適用於你。</div>
     </div>
@@ -257,10 +327,30 @@
 
     <div class="noise-box">
         <div class="noise-box-title">⚡ 市場噪音</div>
-        <p>它不是獨立的一層，而是滲透進每一層裡面的干擾。有些偽裝成學理（「這個成分有研究支持！」），有些偽裝成做法（「這個方法7天見效！」），有些是個案成功故事被當成通則來賣給你。裡面有直銷保健品、有宣稱能加速代謝的燃脂產品、有各種號稱不用節食不用運動的捷徑。更讓我無奈的是，有時候連專業人士也會因為商業利益說出偏頗的話——這我能理解，但也讓我在陪伴學員的過程裡，多了很多「糾錯」的工作。</p>
+        <p>它不是獨立的一層，而是<strong>滲透進每一層裡面的干擾</strong>。有些偽裝成學理（「這個成分有研究支持！」），有些偽裝成做法（「這個方法7天見效！」），有些是個案成功故事被當成通則來賣給你。裡面有直銷保健品、有宣稱能加速代謝的燃脂產品、有各種號稱不用節食不用運動的捷徑。更讓我無奈的是，有時候連專業人士也會因為商業利益說出偏頗的話——這我能理解，但也讓我在陪伴學員的過程裡，多了很多「糾錯」的工作。</p>
     </div>
 
-    <p>如果你的噪音辨識能力不夠強，你很容易在這裡繞很多路、花很多冤枉錢。而且這些說法之所以有說服力，常常是因為它們確實借用了學理的外殼——所以學理層的基礎越紮實，你的過濾能力就越強。</p>
+    <!-- Flow 3: 市場噪音的偽裝 -->
+    <div class="flow-block warn">
+        <div class="flow-label">⚡ 市場噪音的 3 種常見偽裝</div>
+        <div class="flow-row">
+            <div class="flow-step">
+                <div class="flow-emoji">🧪</div>
+                <div class="flow-text">偽裝成學理<small>「這個成分有研究支持！」</small></div>
+            </div>
+            <div class="flow-step">
+                <div class="flow-emoji">⏱️</div>
+                <div class="flow-text">偽裝成做法<small>「這個方法 7 天見效！」</small></div>
+            </div>
+            <div class="flow-step">
+                <div class="flow-emoji">🌟</div>
+                <div class="flow-text">個案當通則<small>「他這樣吃瘦了，你也可以！」</small></div>
+            </div>
+        </div>
+        <div class="flow-note">🛡️ 學理層越紮實，過濾噪音的能力就越強</div>
+    </div>
+
+    <p>如果你的噪音辨識能力不夠強，你很容易在這裡繞很多路、花很多冤枉錢。而且這些說法之所以有說服力，常常是因為它們確實借用了學理的外殼——所以<strong>學理層的基礎越紮實，你的過濾能力就越強</strong>。</p>
 
     <div class="section-divider"><span class="dot"></span></div>
 
@@ -272,7 +362,7 @@
         <p>📌 每個人卡住的地方不一樣。<strong>找到你真正的落點，我們才能一起從那裡往前走</strong>——不繞路、不浪費力氣，用你真正能做到的方式，一步一步走向你想要的狀態。</p>
     </div>
 
-    <p>所以在我們開始任何討論之前，我最想做的一件事，就是先帶你看這張地圖，問你：你現在站在哪裡？</p>
+    <p>所以在我們開始任何討論之前，我最想做的一件事，就是先帶你看這張地圖，問你：<strong>你現在站在哪裡？</strong></p>
 
     <p>不是要你考試，也不是要給你打分數。而是因為，只有你知道自己真正的落點，我們才能一起從那裡往前走。🙌</p>
 
